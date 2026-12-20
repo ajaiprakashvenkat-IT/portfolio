@@ -1,115 +1,452 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ajai Prakash V — Senior Full Stack Engineer</title>
-  <meta name="description" content="Senior Full Stack Engineer with 5+ years in frontend, backend, CI/CD, cloud, and AI-driven product delivery." />
+  <title>Ajai Prakash V — Senior Full-Stack, Cloud &amp; GenAI Engineer</title>
+  <meta name="description"
+    content="Portfolio of Ajai Prakash V — Building scalable web apps, cloud platforms, and trusted AI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-aurora" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- ── NAVBAR ── -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-brand">
-      <span class="brand-bracket">[</span>
-      <span class="brand-name">AJ</span>
-      <span class="brand-bracket">]</span>
+  <!-- ── STICKY GLASS NAVBAR ── -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Ajai Prakash V home">
+        <span class="brand-badge">AJ</span>
+        <span class="brand-text">Ajai Prakash V</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="#experience" class="nav-item">Experience</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#credentials" class="nav-item">Credentials</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open quick navigation menu">
+          <span>Quick Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme"
+          title="Toggle light or dark theme">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <a href="https://github.com/ajaiprakashvenkat-IT" target="_blank" rel="noreferrer"
+          class="nav-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/ajai-prakash-venkatesh/" target="_blank" rel="noreferrer"
+          class="nav-pill nav-pill-primary">LinkedIn</a>
+      </div>
     </div>
-    <div class="nav-links">
-      <a href="https://www.linkedin.com/in/ajai-prakash-venkatesh/" target="_blank" rel="noreferrer" class="nav-link">LinkedIn</a>
-      <a href="https://github.com/ajaiprakashvenkat-IT" target="_blank" rel="noreferrer" class="nav-link">GitHub</a>
-    </div>
-  </nav>
+  </header>
 
-  <!-- ── MAIN GRID ── -->
-  <main class="main-grid">
+  <main id="main-content">
 
-    <!-- LEFT: Identity + Terminal -->
-    <div class="panel-left">
-
-      <!-- Identity above terminal -->
-      <div class="identity">
-        <div class="id-badge">
-          <span class="badge-dot"></span>
-          <span class="badge-mono">Full Stack Engineer</span>
-        </div>
-        <h1 class="id-name">Ajai <em>Prakash V</em></h1>
-        <p class="id-tagline">
-          I build products where <span class="tagline-cycle" id="tagline-cycle">performance meets reliability.</span>
-        </p>
-        <div class="id-stats">
-          <div class="id-stat">
-            <strong>5+</strong><span>Years</span>
+    <!-- ── HERO + INTERACTIVE ARCHITECTURE MAP ── -->
+    <section class="hero section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Senior Full-Stack &middot; Cloud &middot; Agentic AI Engineer</span>
           </div>
-          <div class="id-stat-divider"></div>
-          <div class="id-stat">
-            <strong>6</strong><span>Domains</span>
+
+          <h1 class="hero-title">
+            Building <span class="gradient-text">Scalable Web Apps</span>, Cloud Platforms &amp; Trusted AI.
+          </h1>
+
+          <p class="hero-subtitle">
+            I&rsquo;m <strong>Ajai Prakash V</strong> &mdash; turning complex systems into <span class="tagline-cycle"
+              id="tagline-cycle">clean, reliable products.</span>
+          </p>
+
+          <p class="hero-summary">
+            With 5+ years at Enlivio Health (EMIS) and Cognizant (Caterpillar), I build modular
+            React &amp; Angular interfaces, cloud-native .NET and Python services, and evaluated
+            Agentic AI workflows that teams can trust in production.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn"
+              data-email="ajaiprakashvenkat@gmail.com">
+              <span>Copy Email</span>
+            </button>
           </div>
-          <div class="id-stat-divider"></div>
-          <div class="id-stat">
-            <strong>99.95%</strong><span>Uptime</span>
+
+          <div class="hero-bento-stats" aria-label="Career highlights">
+            <div class="stat-tile spotlight-card">
+              <strong class="stat-num">5+ Years</strong>
+              <span class="stat-lbl">Enlivio (EMIS) &amp; Cognizant</span>
+            </div>
+            <div class="stat-tile spotlight-card">
+              <strong class="stat-num">AWS &amp; Azure</strong>
+              <span class="stat-lbl">Cloud &amp; Containers</span>
+            </div>
+            <div class="stat-tile spotlight-card">
+              <strong class="stat-num">Optum AI Dojo</strong>
+              <span class="stat-lbl">Generative AI Certified</span>
+            </div>
           </div>
         </div>
-      </div>
 
-      <!-- Terminal below identity -->
-      <div class="terminal-window" id="terminal-window">
-        <div class="term-titlebar">
-          <span class="dot dot-red"></span>
-          <span class="dot dot-yellow"></span>
-          <span class="dot dot-green"></span>
-          <span class="term-title">ajai@portfolio ~ bash</span>
+        <!-- RIGHT STAGE: Clean Interactive System Architecture -->
+        <div class="hero-stage spotlight-card">
+          <div class="stage-bar">
+            <span class="stage-title">Architecture Landscape</span>
+            <span class="stage-hint">Click any layer to explore</span>
+          </div>
+
+          <div class="topology-canvas">
+            <svg class="topology-lines" viewBox="0 0 600 260" fill="none" aria-hidden="true">
+              <path class="flow-path" d="M 175 68 L 425 68" />
+              <path class="flow-path flow-delay-1" d="M 175 192 L 425 192" />
+              <path class="flow-path flow-delay-2" d="M 300 68 L 300 192" />
+              <path class="flow-path flow-delay-3" d="M 175 68 C 235 68, 235 192, 300 192" />
+            </svg>
+
+            <button type="button" class="topo-node active" data-node="mfe-react">
+              <span class="node-kicker">UI SHELL &middot; REACT</span>
+              <strong>React + single-spa</strong>
+              <span class="node-sub">Micro-Frontends &amp; Flags</span>
+            </button>
+
+            <button type="button" class="topo-node" data-node="cloud">
+              <span class="node-kicker">BACKEND &amp; CLOUD</span>
+              <strong>APIs &amp; Containers</strong>
+              <span class="node-sub">.NET &amp; Python Containers</span>
+            </button>
+
+            <button type="button" class="topo-node" data-node="genai">
+              <span class="node-kicker">AI &amp; AGENTS</span>
+              <strong>Agentic AI &amp; RAG</strong>
+              <span class="node-sub">LangGraph &amp; DeepEval</span>
+            </button>
+
+            <button type="button" class="topo-node" data-node="mfe-angular">
+              <span class="node-kicker">UI SHELL &middot; ANGULAR</span>
+              <strong>Angular + NgRx</strong>
+              <span class="node-sub">Storefronts &amp; Signals</span>
+            </button>
+
+            <button type="button" class="topo-node" data-node="data">
+              <span class="node-kicker">DATA &amp; CACHE</span>
+              <strong>Redis, SQL &amp; DynamoDB</strong>
+              <span class="node-sub">EF Core, Dapper &amp; RDS</span>
+            </button>
+
+            <button type="button" class="topo-node" data-node="qa">
+              <span class="node-kicker">DELIVERY &amp; QA</span>
+              <strong>CI/CD &amp; BDD Gates</strong>
+              <span class="node-sub">GitHub Actions &amp; Playwright</span>
+            </button>
+          </div>
+
+          <div class="topo-inspector" id="topo-inspector" aria-live="polite"></div>
         </div>
-        <div class="term-body" id="term-body">
-          <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <!-- ── WORK EXPERIENCE ── -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 // Experience</span>
+          <h2 class="section-title">Where I&rsquo;ve Worked</h2>
+          <p class="section-desc">A quick look at the teams I&rsquo;ve partnered with and the systems I&rsquo;ve helped
+            ship.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="exp-card spotlight-card">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role-row">
+                  <h3 class="exp-role">Software Development Engineer</h3>
+                  <span class="exp-badge-current">Current</span>
+                </div>
+                <p class="exp-company">Enlivio Health (formerly EMIS Health)</p>
+              </div>
+              <span class="exp-date">Dec 2024 &ndash; Present</span>
+            </div>
+
+            <ul class="exp-list">
+              <li>Built modular React micro-frontends using single-spa and live feature flags so clinical teams can
+                deploy updates independently without impacting the host shell.</li>
+              <li>Developed containerized .NET microservices on AWS (PostgreSQL and DynamoDB) with clean data-access
+                patterns for reliable multi-store operations.</li>
+              <li>Automated GitHub Actions releases, preview deployments, and end-to-end Playwright/BDD test suites,
+                earning Product Owner recognition for rapid issue resolution.</li>
+            </ul>
+
+            <div class="pill-row">
+              <span class="tech-pill">React &amp; single-spa</span>
+              <span class="tech-pill">.NET &amp; EF Core</span>
+              <span class="tech-pill">AWS &amp; Containers</span>
+              <span class="tech-pill">PostgreSQL &amp; DynamoDB</span>
+              <span class="tech-pill">Playwright BDD</span>
+            </div>
+          </article>
+
+          <article class="exp-card spotlight-card">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role-row">
+                  <h3 class="exp-role">Associate (Software Engineer)</h3>
+                </div>
+                <p class="exp-company">Cognizant Technology Solutions (Client: Caterpillar)</p>
+              </div>
+              <span class="exp-date">Jul 2021 &ndash; Dec 2024</span>
+            </div>
+
+            <ul class="exp-list">
+              <li>Migrated legacy Azure messaging pipelines to AWS (.NET and Python), introducing large-payload S3
+                offloading so telemetry events are delivered without drops.</li>
+              <li>Designed Redis caching and data layers across MS SQL, Aurora PostgreSQL, Cosmos DB, and DynamoDB to
+                speed up reads, earning recognition from Scrum Masters and Project Managers.</li>
+              <li>Built containerized APIs on ECS Fargate and automated Azure DevOps CI/CD pipelines with integrated
+                security scanning and database migration checks.</li>
+            </ul>
+
+            <div class="pill-row">
+              <span class="tech-pill">.NET &amp; Python</span>
+              <span class="tech-pill">Azure &amp; AWS</span>
+              <span class="tech-pill">Redis &amp; Dapper</span>
+              <span class="tech-pill">Docker &amp; Fargate</span>
+              <span class="tech-pill">Azure DevOps</span>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- RIGHT: Skills + Contact -->
-    <div class="panel-right">
-
-      <!-- Skills -->
-      <div class="skills-panel">
-        <span class="panel-label">// skills &amp; expertise — click to explore</span>
-        <div class="skill-chips" id="skill-chips">
-          <button class="chip" data-skill="performance" id="chip-performance">⚡ Performance</button>
-          <button class="chip" data-skill="frontend"    id="chip-frontend">🎨 Frontend</button>
-          <button class="chip" data-skill="backend"     id="chip-backend">⚙️ Backend</button>
-          <button class="chip" data-skill="cloud"       id="chip-cloud">☁️ Cloud</button>
-          <button class="chip" data-skill="devops"      id="chip-devops">🔁 CI/CD</button>
-          <button class="chip" data-skill="ai"          id="chip-ai">🤖 AI</button>
+    <!-- ── PROJECTS BENTO SHOWCASE ── -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-kicker">02 // Projects</span>
+            <h2 class="section-title">Featured Work</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab"
+              aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="genai" role="tab" aria-selected="false">Agentic
+              AI</button>
+            <button type="button" class="filter-btn" data-filter="backend" role="tab"
+              aria-selected="false">Backend</button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab"
+              aria-selected="false">Frontend</button>
+          </div>
         </div>
-        <div class="skill-detail" id="skill-detail">
-          <p class="detail-hint">← Select a skill to explore details</p>
+
+        <div class="bento-grid">
+          <!-- Featured GenAI Card -->
+          <article class="project-card bento-featured spotlight-card" data-category="genai">
+            <div class="bento-split">
+              <div class="bento-info">
+                <div class="project-top">
+                  <span class="project-tag">Optum AI Dojo Capstone</span>
+                  <span class="project-badge">Agentic AI &amp; RAG</span>
+                </div>
+                <h3 class="project-title">AI Dojo &mdash; Clinical Intelligence System &amp; HealthAI Assistant</h3>
+                <p class="project-desc">
+                  A context-grounded clinical Q&amp;A and multi-agent assistant over 100 medical documents. It combines
+                  keyword + semantic search with LLM reranking and strict abstention rules so ungrounded questions never
+                  produce fabricated answers.
+                </p>
+                <ul class="project-points">
+                  <li>Orchestrated ReAct and Supervisor multi-agent workflows in LangGraph with conversation memory
+                    trimming and 5/5 passing automated tests.</li>
+                  <li>Measured retrieval and grounding quality across clean and noisy test sets using a 7-metric
+                    DeepEval evaluation pipeline.</li>
+                </ul>
+                <div class="pill-row">
+                  <span class="tech-pill">Python</span>
+                  <span class="tech-pill">Azure OpenAI</span>
+                  <span class="tech-pill">LangGraph</span>
+                  <span class="tech-pill">Hybrid RAG</span>
+                  <span class="tech-pill">DeepEval</span>
+                </div>
+              </div>
+
+              <div class="scorecard-panel" aria-label="DeepEval evaluation metrics">
+                <span class="eval-kicker">Measured AI Evaluation</span>
+                <div class="eval-bars">
+                  <div class="eval-row">
+                    <div class="eval-label"><span>Precision@3 (Clean)</span><strong>1.00</strong></div>
+                    <div class="eval-track">
+                      <div class="eval-fill fill-emerald" style="--w: 100%"></div>
+                    </div>
+                  </div>
+                  <div class="eval-row">
+                    <div class="eval-label"><span>Precision@3 (Noisy)</span><strong>0.33</strong></div>
+                    <div class="eval-track">
+                      <div class="eval-fill fill-amber" style="--w: 33%"></div>
+                    </div>
+                  </div>
+                  <div class="eval-row">
+                    <div class="eval-label"><span>Faithfulness</span><strong>0.91</strong></div>
+                    <div class="eval-track">
+                      <div class="eval-fill fill-cyan" style="--w: 91%"></div>
+                    </div>
+                  </div>
+                  <div class="eval-row">
+                    <div class="eval-label"><span>Hallucination (Clean)</span><strong>0.00</strong></div>
+                    <div class="eval-track">
+                      <div class="eval-fill fill-emerald" style="--w: 4%"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="eval-foot">
+                  <span>100 Docs</span>
+                  <span>&middot;</span>
+                  <span>7 Metrics</span>
+                  <span>&middot;</span>
+                  <span>5/5 Tests</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FastAPI -->
+          <article class="project-card spotlight-card" data-category="backend">
+            <div class="project-top">
+              <span class="project-tag">Backend Engineering</span>
+              <span class="project-badge">Python API</span>
+            </div>
+            <h3 class="project-title">Social Media &amp; Voting Platform API (FastAPI)</h3>
+            <p class="project-desc">
+              A containerized REST API for user accounts, posts, and duplicate-safe voting backed by PostgreSQL, Alembic
+              schema migrations, and JWT authentication.
+            </p>
+            <ul class="project-points">
+              <li>Automated Pytest integration tests and Docker Compose builds wired into GitHub Actions CI/CD.</li>
+            </ul>
+            <div class="pill-row">
+              <span class="tech-pill">FastAPI</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">SQLAlchemy</span>
+              <span class="tech-pill">Pytest</span>
+              <span class="tech-pill">Docker</span>
+            </div>
+          </article>
+
+          <!-- Angular -->
+          <article class="project-card spotlight-card" data-category="frontend">
+            <div class="project-top">
+              <span class="project-tag">Frontend Engineering</span>
+              <span class="project-badge">Angular UI</span>
+            </div>
+            <h3 class="project-title">Amazing Animal Paintings &amp; Book Management (Angular)</h3>
+            <p class="project-desc">
+              An e-commerce storefront with live search, sorting, and cart state alongside a reactive NgRx Book
+              Management app built in Angular 16 &amp; 17.
+            </p>
+            <ul class="project-points">
+              <li>Built with Standalone Components, Signals, Angular Material, and automated Jasmine/Karma unit tests.
+              </li>
+            </ul>
+            <div class="pill-row">
+              <span class="tech-pill">Angular</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">NgRx</span>
+              <span class="tech-pill">Signals</span>
+              <span class="tech-pill">Jasmine &amp; Karma</span>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <!-- Contact -->
-      <div class="contact-row">
-        <a href="https://www.linkedin.com/in/ajai-prakash-venkatesh/"
-           target="_blank" rel="noreferrer"
-           class="contact-btn linkedin" id="contact-linkedin">
-          <span class="contact-btn-icon">in</span>
-          <span>LinkedIn</span>
-          <span class="contact-arrow">↗</span>
-        </a>
-        <a href="https://github.com/ajaiprakashvenkat-IT"
-           target="_blank" rel="noreferrer"
-           class="contact-btn github" id="contact-github">
-          <span class="contact-btn-icon gh">gh</span>
-          <span>GitHub</span>
-          <span class="contact-arrow">↗</span>
-        </a>
+    <!-- ── CREDENTIALS: CERTIFICATIONS, EDUCATION & AWARDS ── -->
+    <section class="section reveal" id="credentials">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 // Credentials</span>
+          <h2 class="section-title">Certifications, Education &amp; Recognition</h2>
+        </div>
+
+        <div class="cred-grid">
+          <div class="cred-left">
+            <article class="cred-card cert-highlight spotlight-card">
+              <span class="cred-eyebrow">Certification</span>
+              <h3 class="cred-title">Optum AI Dojo Certification (Generative AI)</h3>
+              <p class="cred-sub">Prompt Engineering, Hybrid RAG, DeepEval QA, and Agentic AI Workflows.</p>
+            </article>
+
+            <article class="cred-card spotlight-card">
+              <span class="cred-eyebrow">Education &middot; 2017 &ndash; 2021</span>
+              <h3 class="cred-title">B.E. in Computer Science and Engineering</h3>
+              <p class="cred-sub">Kongu Engineering College &mdash; <strong>CGPA: 8.37 / 10</strong></p>
+            </article>
+          </div>
+
+          <article class="cred-card awards-card spotlight-card">
+            <span class="cred-eyebrow">Awards &amp; Recognition</span>
+            <ul class="awards-list">
+              <li><span class="award-year">2026</span><span>Delivered micro-frontend and workflow automation initiatives
+                  recognized for accelerating clinical feature delivery.</span></li>
+              <li><span class="award-year">2025&ndash;2026</span><span>Recognized by Product Owner for rapid issue
+                  reproduction and root-cause defect resolution.</span></li>
+              <li><span class="award-year">2024&ndash;2025</span><span>Recognized by Scrum Master and Project Manager
+                  for delivering the RedisCache Project.</span></li>
+              <li><span class="award-year">2023&ndash;2024</span><span>Recognized as Star Performer at IOT Townhall
+                  (August) for Q2 performance and twice by stakeholders.</span></li>
+              <li><span class="award-year">2022&ndash;2023</span><span>Recognized by Manager and Team Lead for resolving
+                  critical component issues with DevOps on schedule.</span></li>
+            </ul>
+          </article>
+        </div>
       </div>
+    </section>
 
-    </div>
   </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Ajai Prakash V</p>
+        <p class="footer-note">Building Scalable Web Apps, Cloud Platforms &amp; Trusted AI</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:ajaiprakashvenkat@gmail.com">ajaiprakashvenkat@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ajai-prakash-venkatesh/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/ajaiprakashvenkat-IT" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top">Top &uarr;</a>
+
+  <!-- ── COMMAND PALETTE MODAL (Ctrl+K / Cmd+K) ── -->
+  <div class="cmd-backdrop" id="cmd-backdrop" hidden>
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation palette">
+      <div class="cmd-search-row">
+        <span class="cmd-prompt">&gt;</span>
+        <input type="text" id="cmd-search" class="cmd-search" placeholder="Jump to section, copy email, toggle theme..."
+          autocomplete="off" />
+        <button type="button" class="cmd-esc" id="cmd-close">ESC</button>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
+
 </html>
