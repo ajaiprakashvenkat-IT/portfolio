@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajaiprakashvenkat.pages.dev/sitemap.xml
